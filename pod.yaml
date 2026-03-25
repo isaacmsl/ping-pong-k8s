@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ping-pong-pod
+  labels:
+    app: ping-pong
+spec:
+  containers:
+    - name: ping-pong
+      image: ping-pong-app:latest
+      ports:
+        - containerPort: 8000
